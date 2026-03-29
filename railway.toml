@@ -1,0 +1,8 @@
+# https://railway.app — deploy from GitHub; get https://*.up.railway.app
+[build]
+builder = "NIXPACKS"
+
+[deploy]
+startCommand = "uvicorn app:app --host 0.0.0.0 --port $PORT"
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 10
